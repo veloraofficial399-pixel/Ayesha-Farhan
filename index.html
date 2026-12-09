@@ -372,6 +372,28 @@ body.no-scroll{overflow:hidden}
   </div>
 </section>
 
+<!-- THE OCCASIONS -->
+<section class="details">
+  <div class="details-inner reveal">
+    <div class="section-eyebrow" style="text-align:center">— THE OCCASION —</div>
+    <h2 class="section-title" style="text-align:center">Join Us</h2>
+    <p class="details-lede">Kindly grace the occasion with your esteemed presence and heartfelt duas.</p>
+
+    <!-- NIKAH: lace card -->
+    <div class="lace-card">
+      <img src="/image/lace-frame.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <div class="lace-text">
+        <h3 class="lace-title">Nikah<br><span>Ceremony</span></h3>
+        <div class="lace-rule"></div>
+        <p class="lace-day">Wednesday</p>
+        <p class="lace-date">23 December 2026</p>
+        <p class="lace-time">9:00 PM onwards</p>
+        <button class="lace-cal" type="button" onclick="addToCal('Nikah — Ayesha & Farhan',EVENTS.nikah)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>ADD TO CALENDAR</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- HERO -->
 <section class="hero" id="hero">
   <div class="hero-frame" role="img" aria-label="Floral wedding stage with chandelier">
@@ -434,28 +456,6 @@ body.no-scroll{overflow:hidden}
   </div>
 </section>
 
-<!-- THE OCCASIONS -->
-<section class="details">
-  <div class="details-inner reveal">
-    <div class="section-eyebrow" style="text-align:center">— THE OCCASION —</div>
-    <h2 class="section-title" style="text-align:center">Join Us</h2>
-    <p class="details-lede">Kindly grace the occasion with your esteemed presence and heartfelt duas.</p>
-
-    <!-- NIKAH: lace card -->
-    <div class="lace-card">
-      <img src="/image/lace-frame.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-      <div class="lace-text">
-        <h3 class="lace-title">Nikah<br><span>Ceremony</span></h3>
-        <div class="lace-rule"></div>
-        <p class="lace-day">Wednesday</p>
-        <p class="lace-date">23 December 2026</p>
-        <p class="lace-time">9:00 PM onwards</p>
-        <button class="lace-cal" type="button" onclick="addToCal('Nikah — Ayesha & Farhan',EVENTS.nikah)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>ADD TO CALENDAR</button>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- COUNTDOWN -->
 <section class="countdown">
   <div class="reveal">
@@ -476,7 +476,7 @@ body.no-scroll{overflow:hidden}
 
 <!-- MOMENTS -->
 <section class="moments">
-  <div class="reveal frame"><img src="/image/hands-m.webp" width="900" height="1125" loading="lazy" decoding="async" alt="The couple holding hands"></div>
+  <div class="reveal frame"><img src="/image/ring.webp" width="1077" height="717" loading="lazy" decoding="async" alt="The groom's hand with a ring being placed on the bride's mehendi hand"></div>
   <div class="reveal frame arch"><img src="/image/mehendi.webp" width="590" height="886" loading="lazy" decoding="async" alt="Mehendi-covered hands holding the groom's arm"></div>
 </section>
 
@@ -659,7 +659,7 @@ window.addEventListener('scroll',function(){
   document.getElementById('scrollCue').classList.toggle('show',window.scrollY<=60);
 },{passive:true});
 document.getElementById('scrollCue').addEventListener('click',function(){
-  document.getElementById('hero').scrollIntoView({behavior:'smooth'});
+  document.querySelector('.details').scrollIntoView({behavior:'smooth'});
 });
 
 /* Maps links & calendar buttons only show once filled in above */
